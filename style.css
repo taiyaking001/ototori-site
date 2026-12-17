@@ -1,0 +1,15 @@
+:root{--bg:#FBF7EF;--card:#FFFDF8;--hair:#E9DDC0;--ink:#2B2219;--sub:#7A6A55;--gold:#B8924A}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;line-height:1.8}
+header{text-align:center;padding:48px 20px 24px;background:radial-gradient(ellipse at 50% -20%,#FFF6DD,var(--bg) 70%)}
+header img{width:96px;height:96px;border-radius:22px;box-shadow:0 6px 20px rgba(80,55,20,.18)}
+h1{font-family:"Hiragino Mincho ProN","Noto Serif JP",serif;font-size:28px;margin:16px 0 4px;letter-spacing:.06em}
+header p{color:var(--sub);margin:0}
+.rule{width:120px;height:2px;margin:20px auto 0;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+main{max-width:720px;margin:0 auto;padding:8px 20px 64px}
+h2{font-family:"Hiragino Mincho ProN","Noto Serif JP",serif;font-size:20px;margin:36px 0 8px;padding-left:10px;border-left:4px solid var(--gold)}
+section{background:var(--card);border:1px solid var(--hair);border-radius:14px;padding:4px 20px;margin:12px 0}
+a{color:#8E6A2C}
+footer{text-align:center;color:var(--sub);font-size:13px;padding:24px}
+nav{text-align:center;margin-top:12px}
+nav a{margin:0 10px}
